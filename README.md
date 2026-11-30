@@ -12,8 +12,21 @@ made in September–October 2026 and gave to a tester.
 
 Each release has the source zip and its SHA-256. Inside each zip,
 `README-SOURCE.md` describes the changes, `BUILD.md` explains how to build it,
-and `STRIPPED-BINARIES.md` lists the third-party binaries left out and the
-setup scripts that recreate them.
+`STRIPPED-BINARIES.md` lists the third-party binaries left out and the setup
+scripts that recreate them, and `EXCLUDED.md` lists the other files that are not
+included.
+
+The archives were updated on 2026-11-30. They contain the source needed to
+rebuild each installer. Internal development notes, and third-party files that
+are not ours to redistribute (media without a stated licence, FlexRadio and ARRL
+documents), are not included; `EXCLUDED.md` links to the upstream AetherSDR copies.
+Five SunSDR source comments were edited for accuracy (comment text only, no
+functional change).
+
+The SunSDR2 support is ported from K0KOZ's
+[ArtemisSDR](https://github.com/kk68/ArtemisSDR), whose protocol knowledge comes
+from capturing and analysing the network traffic between ExpertSDR and the
+author's own radio. No ExpertSDR code, binaries, firmware or artwork is included.
 
 ## Status
 
